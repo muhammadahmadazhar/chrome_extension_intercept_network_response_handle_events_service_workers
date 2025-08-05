@@ -1,0 +1,22 @@
+
+
+{
+  "manifest_version": 3,
+  "name": "Monkey Patching",
+  "version": "1.0",
+  "description": "Intercepts and logs fetch requests",
+  "permissions": ["scripting", "activeTab", "tabs", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
