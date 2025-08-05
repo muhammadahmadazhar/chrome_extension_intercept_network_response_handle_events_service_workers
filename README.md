@@ -1,0 +1,2 @@
+# chrome_extension_intercept_network_response_handle_events_service_workers
+Chrome Extension with handle events with service workers to intercept network response 
